@@ -202,7 +202,7 @@ def natural_sort(elements):
     Keyword arguments:
         - l -- The list to sort
     """
-    convert = lambda text: int(text) if text.isdigit() else text.lower()
+    convert = lambda text: int(text) if text.isdigit() else text.casefold()
     alphanum_key = lambda key: [convert(c) for c in re.split('([0-9]+)', str(key))]
     return sorted(elements, key=alphanum_key)
 
