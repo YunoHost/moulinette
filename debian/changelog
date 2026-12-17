@@ -1,3 +1,11 @@
+moulinette (13.0.6) stable; urgency=low
+
+  - dev tools: workflows: build: allow archive (3bc1f6b4)
+
+  Thanks to all contributors <3 ! (Félix Piédallu)
+
+ -- ljf <ljf@yunohost.org>  Thu, 17 Dec 2026 11:40:42 +0100
+
 moulinette (13.0.5) testing; urgency=low
 
   - workflows: build: Fix detection of tag CI (f4ad389c)
